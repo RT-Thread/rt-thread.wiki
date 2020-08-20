@@ -5,6 +5,7 @@ TODO
 | [bernard](https://github.com/BernardXiong), [jesven](https://github.com/jesven) | [kernel](https://github.com/RT-Thread/rt-thread/tree/master/src) | |
 | | [bsp](https://github.com/RT-Thread/rt-thread/tree/master/bsp) | | |
 | | | stm32 | |
+| [Thomas](https://github.com/supperthomas) | | [nrf5x](https://github.com/RT-Thread/rt-thread/tree/master/bsp/nrf5x) | |
 | [wosayttn](https://github.com/wosayttn) | | nuvoton | |
 | | [components](https://github.com/RT-Thread/rt-thread/tree/master/components) | | |
 | | | [cplusplus](https://github.com/RT-Thread/rt-thread/tree/master/components/cplusplus) | |
